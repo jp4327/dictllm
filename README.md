@@ -30,8 +30,8 @@ We propose a post-training compression method that expresses LLMs as shared dict
 
 Download and create a conda environment by running the following.
 ```bash
-conda create -n qbasis python=3.11 -y
-conda activate qbasis
+conda create -n dictllm python=3.11 -y
+conda activate dictllm
 ```
 Install core dependencies first.
 ```bash

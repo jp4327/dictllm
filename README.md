@@ -17,7 +17,7 @@
 [![slide](https://img.shields.io/badge/-slide-grey)](./docs/assets/files/[NeurIPS%202026]%20DictLLM_slide_v1.pdf)
 [![poster](https://img.shields.io/badge/-poster-grey)](./docs/assets/files/[NeurIPS%202026]%20DictLLM_Poster_v1.pdf)
 
-This repository contains the evaluation code for the following paper: 
+This repository contains the official implementation code for the following paper: 
 
 [**DictLLM : Post-training Compression of Large Language Model with Dictionary Kernels**](https://arxiv.org/abs/2611.08082)
 
